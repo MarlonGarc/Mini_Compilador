@@ -1,0 +1,14 @@
+// test4.klx – Ciclo para: cálculo de factorial
+// Prueba: ciclo para ... desde ... hasta
+
+kalku Factorial:
+    entero factorial := 1;
+
+    /* El ciclo multiplica factorial por cada i
+       desde 1 hasta 5 (5! = 120) */
+    para entero i desde 1 hasta 5:
+        factorial := factorial * i;
+    fin
+
+    mostrar(factorial);
+fin

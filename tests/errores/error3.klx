@@ -1,0 +1,9 @@
+// error3.klx – ERROR SINTÁCTICO: paréntesis sin cerrar en condición si
+// Falta el ')' antes de ':' en la línea 5
+
+kalku ErrorSintactico2:
+    entero num := 25;
+    si (num > 10:
+        mostrar(num);
+    fin
+fin

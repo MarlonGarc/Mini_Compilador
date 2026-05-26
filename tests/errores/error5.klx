@@ -1,0 +1,13 @@
+// error5.klx – ERRORES MIXTOS: léxico + sintáctico
+// 1) Léxico:    símbolo '$' no permitido (línea 5)
+// 2) Sintáctico: 'integer' no es tipo válido en KALX (línea 4)
+// 3) Sintáctico: 'si' sin paréntesis en condición (línea 6)
+// 4) Sintáctico: 'mostrar' sin punto y coma (línea 7)
+
+kalku ErrorMixto:
+    integer n := 10;
+    entero  m := n $ 2;
+    si n > 5:
+        mostrar(n)
+    fin
+fin

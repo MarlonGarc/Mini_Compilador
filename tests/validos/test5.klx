@@ -1,0 +1,35 @@
+// test5.klx – Definición y llamada a funciones
+// Prueba: funcion, retorna, parámetros, tipos de retorno, llamadas anidadas
+// NOTA: 'y' y 'o' son palabras reservadas; se evitan como identificadores
+
+kalku Funciones:
+
+    funcion maximo(entero a, entero b) -> entero:
+        si (a >= b):
+            retorna a;
+        sino:
+            retorna b;
+        fin
+    fin
+
+    funcion esPar(entero n) -> bool:
+        retorna n % 2 == 0;
+    fin
+
+    funcion areaCirculo(decimal radio) -> decimal:
+        decimal pi := 3.14159;
+        retorna pi * radio * radio;
+    fin
+
+    // Uso de las funciones
+    entero num1 := 15;
+    entero num2 := 42;
+    entero max  := maximo(num1, num2);
+    mostrar(max);
+
+    bool par := esPar(num2);
+    mostrar(par);
+
+    decimal area := areaCirculo(5.0);
+    mostrar(area);
+fin

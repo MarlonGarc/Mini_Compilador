@@ -1,0 +1,8 @@
+// error4.klx – ERROR SINTÁCTICO: paréntesis sin cerrar en expresión
+// La expresión de la línea 5 abre '(' pero nunca la cierra
+
+kalku ErrorSintactico3:
+    entero x := 5;
+    entero resultado := (x + 3 * 2;
+    mostrar(resultado);
+fin

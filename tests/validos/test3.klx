@@ -1,0 +1,16 @@
+// test3.klx – Ciclo mientras: suma de los primeros N naturales
+// Prueba: declaraciones, while, asignación, expresión aritmética
+
+kalku SumaNatural:
+    entero n     := 100;
+    entero i     := 1;
+    entero total := 0;
+
+    mientras (i <= n):
+        total := total + i;
+        i     := i + 1;
+    fin
+
+    // Resultado esperado: 5050
+    mostrar(total);
+fin

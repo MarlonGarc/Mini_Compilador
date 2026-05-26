@@ -1,0 +1,23 @@
+// test1.klx – Operaciones aritméticas básicas
+// Prueba: +  -  *  /  %  ^  raiz()
+
+kalku Aritmetica:
+    entero a := 10;
+    entero b := 3;
+
+    entero suma      := a + b;
+    entero resta     := a - b;
+    entero producto  := a * b;
+    decimal division := 10.0 / 4.0;
+    entero modulo    := a % b;
+    entero potencia  := 2 ^ 8;
+    decimal raizCuad := raiz(144.0);
+
+    mostrar(suma);
+    mostrar(resta);
+    mostrar(producto);
+    mostrar(division);
+    mostrar(modulo);
+    mostrar(potencia);
+    mostrar(raizCuad);
+fin

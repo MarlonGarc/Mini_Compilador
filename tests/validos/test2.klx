@@ -1,0 +1,32 @@
+// test2.klx – Estructuras condicionales si / sino
+// Prueba: if-else anidado, operadores de comparación y lógicos
+// NOTA: 'y' es palabra reservada (AND), se usan nombres alternativos
+
+kalku Condicional:
+    entero edad := 18;
+    texto categoria := "menor";
+
+    si (edad >= 18):
+        categoria := "adulto";
+    fin
+
+    mostrar(categoria);
+
+    entero num1 := 100;
+    entero num2 := 200;
+    entero mayor := 0;
+
+    si (num1 > num2):
+        mayor := num1;
+    sino:
+        mayor := num2;
+    fin
+
+    mostrar(mayor);
+
+    // Condicion compuesta con operador logico
+    bool valido := vero;
+    si (edad >= 18 y valido):
+        mostrar(edad);
+    fin
+fin

@@ -1,0 +1,8 @@
+// error1.klx – ERROR SINTÁCTICO: falta punto y coma
+// La línea 5 declara 'x' sin ';' al final
+
+kalku ErrorSintactico1:
+    entero x := 10
+    entero y := 20;
+    mostrar(x + y);
+fin

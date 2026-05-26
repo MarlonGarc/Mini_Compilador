@@ -1,0 +1,9 @@
+// error2.klx – ERROR LÉXICO: caracteres no permitidos @ y #
+// Los símbolos @ y # no están definidos en KALX
+
+kalku ErrorLexico1:
+    entero base := 5;
+    entero resultado := base @ 3;
+    decimal calculo := 3.14 # 2;
+    mostrar(resultado);
+fin
